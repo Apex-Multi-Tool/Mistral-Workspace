@@ -1,0 +1,44 @@
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'Media/**'
+      - 'Docs/**'
+      - 'Internal-Tools/**'
+      - 'Urls-And-Endpoints/**'
+      - '.github/workflows/update-context.yml'   # allow self-updates
+
+permissions:
+  contents: write
+
+jobs:
+  update-context:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # needed to detect changes properly
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Update Context JSONs + README
+        run: python .github/scripts/update_context.py
+
+      - name: Commit & Push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          
+          git add Context/ README.md Urls-And-Endpoints/ || true
+          
+          if git diff --staged --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "chore(context): update context indexes [skip ci]"
+            git push
+          fi
+concurrency: 
