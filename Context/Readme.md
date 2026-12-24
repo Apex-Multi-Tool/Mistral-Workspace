@@ -1,1 +1,6 @@
-Project Context for LLM
+# Project Context for LLM
+
+1. Context/EsportBettingBot/bettingbot.json
+`Development context for Esport/Apex Betting Bot`
+
+
