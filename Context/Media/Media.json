@@ -1,9 +1,69 @@
 {
-  "updated": "2026-12-25T00:31:08Z",
+  "updated": "2026-12-25T01:07:54Z",
   "files": [
+    {
+      "path": "Media/Admin-Logo.png",
+      "filename": "Admin-Logo.png",
+      "description": null
+    },
+    {
+      "path": "Media/ApexBettingBot-Logo.jpg",
+      "filename": "ApexBettingBot-Logo.jpg",
+      "description": null
+    },
+    {
+      "path": "Media/ApexCoin.v2.jpg",
+      "filename": "ApexCoin.v2.jpg",
+      "description": null
+    },
+    {
+      "path": "Media/ApexPlatform-logo.jpg",
+      "filename": "ApexPlatform-logo.jpg",
+      "description": null
+    },
+    {
+      "path": "Media/Donations-Icon.jpg",
+      "filename": "Donations-Icon.jpg",
+      "description": null
+    },
+    {
+      "path": "Media/Donations-Logo.jpg",
+      "filename": "Donations-Logo.jpg",
+      "description": null
+    },
     {
       "path": "Media/Readme.md",
       "filename": "Readme.md",
+      "description": null
+    },
+    {
+      "path": "Media/admin-logo.png",
+      "filename": "admin-logo.png",
+      "description": null
+    },
+    {
+      "path": "Media/apex-betting-bot-logo.jpg",
+      "filename": "apex-betting-bot-logo.jpg",
+      "description": null
+    },
+    {
+      "path": "Media/apex-platform-logo.jpg",
+      "filename": "apex-platform-logo.jpg",
+      "description": null
+    },
+    {
+      "path": "Media/apexllm-banner.png",
+      "filename": "apexllm-banner.png",
+      "description": null
+    },
+    {
+      "path": "Media/apexllm-logo.png",
+      "filename": "apexllm-logo.png",
+      "description": null
+    },
+    {
+      "path": "Media/og-image.png",
+      "filename": "og-image.png",
       "description": null
     }
   ]
