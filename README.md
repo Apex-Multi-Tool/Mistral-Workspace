@@ -24,7 +24,7 @@ Workspace for Mistral / Apex Multi-Tool.
 
 - [`Docs/Readme.md`](Docs/Readme.md) — *(no description)*
 - [`Docs/bothost-request.html`](Docs/bothost-request.html) — *(no description)*
-- [`Docs/feedback-edit.html.md`](Docs/feedback-edit.html.md) — Feedback Form. For EsportBettingBot
+- [`Docs/feedback.html`](Docs/feedback.html) — *(no description)*
 
 ### Internal-Tools
 
