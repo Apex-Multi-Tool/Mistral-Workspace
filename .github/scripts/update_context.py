@@ -9,6 +9,7 @@ Adds last_modified timestamp for every file.
 from __future__ import annotations
 import json
 import re
+import subprocess
 from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
@@ -35,11 +36,10 @@ DESC_PATTERN = re.compile(
 
 def iso_mtime(path: Path) -> str:
     """Return file last modified time in UTC ISO format."""
-    try:
-        ts = path.stat().st_mtime
-        return datetime.fromtimestamp(ts, tz=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    except Exception:
-        return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    return subprocess.check_output(
+        ["git", "log", "-1", "--format=%cI", "--", str(path)],
+        text=True,
+    ).strip()
 
 def extract_description(file_path: Path) -> str | None:
     if file_path.suffix.lower() not in {".md", ".markdown", ".txt", ".json", ".yml", ".yaml"}:
@@ -85,10 +85,7 @@ def scan_special_file(filename: str) -> list[dict]:
         "filename": path.name,
         "subfolder": "",
         "description": extract_description(path),
-        return subprocess.check_output(
-    ["git", "log", "-1", "--format=%cI", "--", str(path)],
-    text=True,
-).strip()
+        "last_modified": iso_mtime(path),
     }]
 
 def write_json(target: str, files: list[dict]):
