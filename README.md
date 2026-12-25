@@ -1,9 +1,8 @@
-# Mistral Github Workspace
+# Mistral-Workspace
 
-ApexMultiTools Project Workspace for Mistral
+Workspace for Mistral / Apex Multi-Tool.
 
 ## Context Indexes (auto-updated)
-`Here Agents can always find the latest Project Context Data Fast by Referencing (https://github.com/Apex-Multi-Tool/Mistral-Workspace/tree/16cdd6c85194e53d93f6e19ae23dac085a7786f5/Context) (Mistral-Workspace/Context/)`
 
 ### Media
 
