@@ -159,10 +159,47 @@ def update_root_readme(all_data: dict[str, list[dict]]):
     (ROOT / "README.md").write_text("\n".join(lines), encoding="utf-8")
     print("✓ Updated root README.md (with nested grouping)")
 
+# Folder READMEs that list their own documents between the two AUTO-DOCS markers
+AUTO_READMES = ["Internal-Tools/Workers", "Internal-Tools/Runners"]
+AUTO_BLOCK = re.compile(
+    r"^<!-- AUTO-DOCS:START -->$.*?^<!-- AUTO-DOCS:END -->$",
+    re.DOTALL | re.MULTILINE,
+)
+
+def update_folder_readme(folder: str):
+    base = ROOT / folder
+    readme = base / "Readme.md"
+    if not readme.exists():
+        return
+
+    lines = ["<!-- AUTO-DOCS:START -->"]
+    for path in sorted(base.rglob("*")):
+        if not path.is_file() or path == readme or path.name.startswith("."):
+            continue
+        rel = path.relative_to(base).as_posix()
+        desc = extract_description(path) or "*(no description)*"
+        lines.append(f"- [`{rel}`]({rel}) — {desc}")
+    if len(lines) == 1:
+        lines.append("_No documents yet._")
+    lines.append("<!-- AUTO-DOCS:END -->")
+    block = "\n".join(lines)
+
+    text = readme.read_text(encoding="utf-8")
+    if AUTO_BLOCK.search(text):
+        text = AUTO_BLOCK.sub(lambda _: block, text, count=1)
+    else:
+        text = text.rstrip() + "\n\n" + block + "\n"
+    readme.write_text(text, encoding="utf-8")
+    print(f"✓ Updated {readme.as_posix()}")
+
 def main():
     # Ensure all source folders exist
     for folder in SOURCE_FOLDERS:
         (ROOT / folder).mkdir(exist_ok=True)
+
+    # Refresh folder READMEs first so their timestamps and content get indexed
+    for folder in AUTO_READMES:
+        update_folder_readme(folder)
 
     all_data = {}
 
