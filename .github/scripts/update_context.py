@@ -85,7 +85,10 @@ def scan_special_file(filename: str) -> list[dict]:
         "filename": path.name,
         "subfolder": "",
         "description": extract_description(path),
-        "last_modified": iso_mtime(path),
+        return subprocess.check_output(
+    ["git", "log", "-1", "--format=%cI", "--", str(path)],
+    text=True,
+).strip()
     }]
 
 def write_json(target: str, files: list[dict]):
