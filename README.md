@@ -47,6 +47,10 @@ Workspace for Mistral / Apex Multi-Tool.
 
 _No files yet._
 
+### Changelog
+
+_No files yet._
+
 ---
 
 Context files live under `Context/{Folder}/`.

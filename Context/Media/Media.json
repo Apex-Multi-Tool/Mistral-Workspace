@@ -1,83 +1,96 @@
 {
-  "updated": "2026-12-25T02:20:58Z",
+  "updated": "2026-12-25T02:31:27Z",
   "files": [
     {
       "path": "Media/Admin-Logo.png",
       "filename": "Admin-Logo.png",
       "subfolder": "",
-      "description": null
+      "description": null,
+      "last_modified": "2026-12-25T02:31:26Z"
     },
     {
       "path": "Media/ApexBettingBot-Logo.jpg",
       "filename": "ApexBettingBot-Logo.jpg",
       "subfolder": "",
-      "description": null
+      "description": null,
+      "last_modified": "2026-12-25T02:31:26Z"
     },
     {
       "path": "Media/ApexCoin.v2.jpg",
       "filename": "ApexCoin.v2.jpg",
       "subfolder": "",
-      "description": null
+      "description": null,
+      "last_modified": "2026-12-25T02:31:26Z"
     },
     {
       "path": "Media/ApexPlatform-logo.jpg",
       "filename": "ApexPlatform-logo.jpg",
       "subfolder": "",
-      "description": null
+      "description": null,
+      "last_modified": "2026-12-25T02:31:26Z"
     },
     {
       "path": "Media/Donations-Icon.jpg",
       "filename": "Donations-Icon.jpg",
       "subfolder": "",
-      "description": null
+      "description": null,
+      "last_modified": "2026-12-25T02:31:26Z"
     },
     {
       "path": "Media/Donations-Logo.jpg",
       "filename": "Donations-Logo.jpg",
       "subfolder": "",
-      "description": null
+      "description": null,
+      "last_modified": "2026-12-25T02:31:26Z"
     },
     {
       "path": "Media/Readme.md",
       "filename": "Readme.md",
       "subfolder": "",
-      "description": null
+      "description": null,
+      "last_modified": "2026-12-25T02:31:26Z"
     },
     {
       "path": "Media/admin-logo.png",
       "filename": "admin-logo.png",
       "subfolder": "",
-      "description": null
+      "description": null,
+      "last_modified": "2026-12-25T02:31:26Z"
     },
     {
       "path": "Media/apex-betting-bot-logo.jpg",
       "filename": "apex-betting-bot-logo.jpg",
       "subfolder": "",
-      "description": null
+      "description": null,
+      "last_modified": "2026-12-25T02:31:26Z"
     },
     {
       "path": "Media/apex-platform-logo.jpg",
       "filename": "apex-platform-logo.jpg",
       "subfolder": "",
-      "description": null
+      "description": null,
+      "last_modified": "2026-12-25T02:31:26Z"
     },
     {
       "path": "Media/apexllm-banner.png",
       "filename": "apexllm-banner.png",
       "subfolder": "",
-      "description": null
+      "description": null,
+      "last_modified": "2026-12-25T02:31:26Z"
     },
     {
       "path": "Media/apexllm-logo.png",
       "filename": "apexllm-logo.png",
       "subfolder": "",
-      "description": null
+      "description": null,
+      "last_modified": "2026-12-25T02:31:26Z"
     },
     {
       "path": "Media/og-image.png",
       "filename": "og-image.png",
       "subfolder": "",
-      "description": null
+      "description": null,
+      "last_modified": "2026-12-25T02:31:26Z"
     }
   ]
 }
