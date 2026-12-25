@@ -8,6 +8,7 @@ on:
       - 'Docs/**'
       - 'Internal-Tools/**'
       - 'Urls-And-Endpoints/**'
+      - 'Project-Files/**'                    # ← new
       - '.github/workflows/update-context.yml'
       - '.github/scripts/update_context.py'
 
@@ -28,7 +29,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v5
         with:
-          fetch-depth: 0          # needed for proper rebase
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v6
@@ -43,7 +44,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-          git add Context/ README.md Urls-And-Endpoints/ Docs/ Media/ Internal-Tools/ || true
+          git add Context/ README.md \
+                  Media/ Docs/ Internal-Tools/ Urls-And-Endpoints/ Project-Files/ || true
 
           if git diff --staged --quiet; then
             echo "No changes to commit"
@@ -53,9 +55,8 @@ jobs:
           REASON="${{ github.event.inputs.reason || 'Auto update from push' }}"
           git commit -m "chore(context): update context indexes – ${REASON} [skip ci]"
 
-          # Safely integrate any new commits that arrived while we were running
+          # Fix non-fast-forward by rebasing on latest main
           git pull --rebase origin main
-
           git push origin main
 
       - name: Send notification (optional)
