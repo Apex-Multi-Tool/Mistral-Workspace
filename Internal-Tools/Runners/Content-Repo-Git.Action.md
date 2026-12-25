@@ -1,4 +1,5 @@
-{Context-Desc} Content Repo Sync Git Workflow {/Context-Desc}
+{Context-Desc} 
+Content Repo Sync Git Workflow {/Context-Desc}
         
 # Content-Repo-Git.Action
 
