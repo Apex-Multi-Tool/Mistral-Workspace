@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-25T04:04:27Z",
+  "updated": "2026-12-25T04:40:27Z",
   "files": [
     {
       "path": "Docs/Readme.md",
       "filename": "Readme.md",
       "subfolder": "",
       "description": "Request TwitchBot Host Form. In HTML Format",
-      "last_modified": "2026-12-25T04:04:27Z"
+      "last_modified": "2026-12-25T03:12:08+01:00"
     },
     {
       "path": "Docs/bothost-request.html.md",
       "filename": "bothost-request.html.md",
       "subfolder": "",
       "description": "Request TwitchBot Host Form. In HTML Format",
-      "last_modified": "2026-12-25T04:04:27Z"
+      "last_modified": "2026-12-25T03:12:57+01:00"
     },
     {
       "path": "Docs/feedback.html.md",
       "filename": "feedback.html.md",
       "subfolder": "",
       "description": "Feedback Form. For EsportBettingBot",
-      "last_modified": "2026-12-25T04:04:27Z"
+      "last_modified": "2026-12-25T03:13:25+01:00"
     }
   ]
 }
