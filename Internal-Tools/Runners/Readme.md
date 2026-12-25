@@ -2,14 +2,26 @@
 ApexMultiToolsGroup Internal development Git Action Workflow runners
 {/Context-Desc}
 
-# Internal Git Action Workflows
+# Git Action Runners
 
-## Git Action Documents
+Docs for our Git Action workflows.
+
+## Under Development
+
+- Full Release workflow
+
+## Files
 
 <!-- AUTO-DOCS:START -->
 - [`Content-Repo-Git.Action.md`](Content-Repo-Git.Action.md) — Content Repo Sync Git Action Workflow
 <!-- AUTO-DOCS:END -->
 
-## Under Development
+## Adding files
 
-1. Full Release workflow
+Add a file to this folder and push. To give a text file a description, start it with:
+
+```
+{Context-Desc}
+Short description
+{/Context-Desc}
+```
