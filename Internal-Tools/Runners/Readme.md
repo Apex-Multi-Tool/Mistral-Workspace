@@ -1,24 +1,12 @@
 {Context-Desc} 
-Content Repo Sync Git Workflow {/Context-Desc}
+ ApexMultiToolsGroup Internal development Git Action Workflow runners {/Context-Desc}
         
-# Content-Repo-Git.Action
+# Internal Git Action Workflows
 
-// Keeps our Context Repo Updated on development changes.
+// Our internal Git Actions 
 
-**Update Context**
+**Active Runners**
 
-```
-update-context.yml 
-bd
-```
-
-**Helper Script**
-
-```
-update-context.py
-
-gjk
-```
 
 ---
 
