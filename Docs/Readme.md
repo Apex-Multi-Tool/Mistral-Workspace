@@ -1,13 +1,24 @@
-// Upload all new final version docs here
+{Context-Desc}
+Final versions of project documents
+{/Context-Desc}
 
-// Context Runner is [Live] (All new docs will be added to Context)
+# Docs
 
-**Add Context By adding this to the Doc**
+Upload final versions of new docs here.
+
+## Files
+
+<!-- AUTO-DOCS:START -->
+- [`bothost-request.html.md`](bothost-request.html.md) — Request TwitchBot Host Form. In HTML Format
+- [`feedback.html.md`](feedback.html.md) — Feedback Form. For EsportBettingBot
+<!-- AUTO-DOCS:END -->
+
+## Adding files
+
+Add a file to this folder and push. To give a text file a description, start it with:
+
 ```
 {Context-Desc}
-Request TwitchBot Host Form. In HTML Format
+Short description
 {/Context-Desc}
 ```
-
----
-
