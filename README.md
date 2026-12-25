@@ -8,9 +8,9 @@ Agents: find the latest project context data in [`Context/`](Context/).
 
 ### Media
 
-- [`Admin-Logo.png`](Media/Admin-Logo.png) — *(Admin Logo)*
-- [`ApexBettingBot-Logo.jpg`](Media/ApexBettingBot-Logo.jpg) — *(Betting Bot Logo)*
-- [`ApexCoin.v2.jpg`](Media/ApexCoin.v2.jpg) — *(ApexCoin)*
+- [`Admin-Logo.png`](Media/Admin-Logo.png) — *(no description)*
+- [`ApexBettingBot-Logo.jpg`](Media/ApexBettingBot-Logo.jpg) — *(no description)*
+- [`ApexCoin.v2.jpg`](Media/ApexCoin.v2.jpg) — *(no description)*
 - [`ApexPlatform-logo.jpg`](Media/ApexPlatform-logo.jpg) — *(no description)*
 - [`Donations-Icon.jpg`](Media/Donations-Icon.jpg) — *(no description)*
 - [`Donations-Logo.jpg`](Media/Donations-Logo.jpg) — *(no description)*
