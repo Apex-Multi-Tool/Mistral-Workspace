@@ -1,22 +1,25 @@
 #!/usr/bin/env python3
 """
-Scans Media, Docs, Internal-Tools, Urls-And-Endpoints
-and keeps the corresponding Context/*.json files + root README.md up to date.
+Scans Media, Docs, Internal-Tools, Urls-And-Endpoints, Project-Files
+(including nested folders) and keeps the corresponding Context/*.json
+files + root README.md up to date.
 """
 
 from __future__ import annotations
 import json
-import os
 import re
+from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(".")
+
 SOURCE_FOLDERS = {
     "Media": "Context/Media/Media.json",
     "Docs": "Context/Docs/Docs.json",
     "Internal-Tools": "Context/Internal-Tools/Internal-Tools.json",
     "Urls-And-Endpoints": "Context/Urls-And-Endpoints/Urls-And-Endpoints.json",
+    "Project-Files": "Context/Project-Files/Project-Files.json",   # ← new
 }
 
 DESC_PATTERN = re.compile(
@@ -25,7 +28,6 @@ DESC_PATTERN = re.compile(
 )
 
 def extract_description(file_path: Path) -> str | None:
-    """Return description from {Context-Desc}...{/Context-Desc} or None."""
     if file_path.suffix.lower() not in {".md", ".markdown", ".txt", ".json", ".yml", ".yaml"}:
         return None
     try:
@@ -34,7 +36,7 @@ def extract_description(file_path: Path) -> str | None:
         return None
     match = DESC_PATTERN.search(text)
     if match:
-        return " ".join(match.group(1).strip().split())  # normalize whitespace
+        return " ".join(match.group(1).strip().split())
     return None
 
 
@@ -47,9 +49,15 @@ def scan_folder(folder: str) -> list[dict]:
     for path in sorted(base.rglob("*")):
         if path.is_file() and not path.name.startswith("."):
             rel = path.as_posix()
+            rel_inside = path.relative_to(base).as_posix()
+            parent = str(Path(rel_inside).parent)
+            if parent == ".":
+                parent = ""
+
             entries.append({
                 "path": rel,
                 "filename": path.name,
+                "subfolder": parent,
                 "description": extract_description(path),
             })
     return entries
@@ -63,12 +71,14 @@ def write_json(target: str, files: list[dict]):
         "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "files": files,
     }
-    target_path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    target_path.write_text(
+        json.dumps(data, indent=2, ensure_ascii=False) + "\n",
+        encoding="utf-8"
+    )
     print(f"✓ Updated {target} ({len(files)} files)")
 
 
 def update_root_readme(all_data: dict[str, list[dict]]):
-    """Rewrite the main README with a clean index of everything."""
     lines = [
         "# Mistral-Workspace",
         "",
@@ -81,19 +91,38 @@ def update_root_readme(all_data: dict[str, list[dict]]):
     for folder, files in all_data.items():
         lines.append(f"### {folder}")
         lines.append("")
+
         if not files:
             lines.append("_No files yet._")
-        else:
-            for f in files:
+            lines.append("")
+            continue
+
+        groups: dict[str, list] = defaultdict(list)
+        for f in files:
+            groups[f["subfolder"]].append(f)
+
+        # Root files first
+        if "" in groups:
+            for f in groups[""]:
                 desc = f["description"] or "*(no description)*"
-                lines.append(f"- [`{f['path']}`]({f['path']}) — {desc}")
-        lines.append("")
+                lines.append(f"- [`{f['filename']}`]({f['path']}) — {desc}")
+            lines.append("")
+
+        # Nested folders
+        for sub in sorted(k for k in groups if k):
+            lines.append(f"#### `{sub}/`")
+            lines.append("")
+            for f in groups[sub]:
+                desc = f["description"] or "*(no description)*"
+                lines.append(f"- [`{f['filename']}`]({f['path']}) — {desc}")
+            lines.append("")
 
     lines += [
         "---",
         "",
         "Context files live under `Context/{Folder}/`.",
-        "Add a description to any markdown file with:",
+        "",
+        "Add a description to any markdown/text file with:",
         "",
         "```markdown",
         "{Context-Desc}",
@@ -104,17 +133,13 @@ def update_root_readme(all_data: dict[str, list[dict]]):
     ]
 
     (ROOT / "README.md").write_text("\n".join(lines), encoding="utf-8")
-    print("✓ Updated root README.md")
+    print("✓ Updated root README.md (with nested grouping)")
 
 
 def main():
-    # Ensure source folders exist
+    # Ensure all source folders exist
     for folder in SOURCE_FOLDERS:
         (ROOT / folder).mkdir(exist_ok=True)
-        # Create a tiny placeholder if completely empty (optional)
-        readme = ROOT / folder / "Readme.md"
-        if not any((ROOT / folder).iterdir()):
-            readme.write_text(f"// Place files for {folder} here\n", encoding="utf-8")
 
     all_data = {}
     for folder, json_path in SOURCE_FOLDERS.items():
