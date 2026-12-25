@@ -30,6 +30,10 @@ Workspace for Mistral / Apex Multi-Tool.
 
 - [`Readme.md`](Internal-Tools/Readme.md) — *(no description)*
 
+#### `Workers/`
+
+- [`Readme.md`](Internal-Tools/Workers/Readme.md) — *(no description)*
+
 ### Urls-And-Endpoints
 
 - [`Contact-us-form.md`](Urls-And-Endpoints/Contact-us-form.md) — Formspree Endpoint used as contact us Form for EsportBettingBot access in wiki.js https://wiki.apexmultitool.se/contact-us.html/
