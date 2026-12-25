@@ -1,14 +1,16 @@
 {
-  "updated": "2026-12-25T01:32:28Z",
+  "updated": "2026-12-25T01:38:54Z",
   "files": [
     {
       "path": "Urls-And-Endpoints/Contact-us-form.md",
       "filename": "Contact-us-form.md",
+      "subfolder": "",
       "description": "Formspree Endpoint used as contact us Form for EsportBettingBot access in wiki.js https://wiki.apexmultitool.se/contact-us.html/"
     },
     {
       "path": "Urls-And-Endpoints/Readme.md",
       "filename": "Readme.md",
+      "subfolder": "",
       "description": null
     }
   ]

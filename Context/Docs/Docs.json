@@ -1,19 +1,22 @@
 {
-  "updated": "2026-12-25T01:32:28Z",
+  "updated": "2026-12-25T01:38:54Z",
   "files": [
     {
       "path": "Docs/Readme.md",
       "filename": "Readme.md",
+      "subfolder": "",
       "description": null
     },
     {
       "path": "Docs/bothost-request.html",
       "filename": "bothost-request.html",
+      "subfolder": "",
       "description": null
     },
     {
       "path": "Docs/feedback.html",
       "filename": "feedback.html",
+      "subfolder": "",
       "description": null
     }
   ]
