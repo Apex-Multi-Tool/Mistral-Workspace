@@ -13,3 +13,7 @@ ApexMultiToolsGroup Internal development Git Action Workflow runners
 ## Under Development
 
 1. Full Release workflow
+
+<!-- AUTO-DOCS:START -->
+- [`Content-Repo-Git.Action.md`](Content-Repo-Git.Action.md) — Content Repo Sync Git Action Workflow
+<!-- AUTO-DOCS:END -->
