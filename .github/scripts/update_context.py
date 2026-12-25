@@ -104,11 +104,13 @@ def write_json(target: str, files: list[dict]):
 
 def update_root_readme(all_data: dict[str, list[dict]]):
     lines = [
-        "# Mistral-Workspace",
+        "# Mistral Github Workspace",
         "",
-        "Workspace for Mistral / Apex Multi-Tool.",
+        "ApexMultiTools Project Workspace for Mistral",
         "",
         "## Context Indexes (auto-updated)",
+        "",
+        "Agents: find the latest project context data in [`Context/`](Context/).",
         "",
     ]
 
@@ -160,7 +162,26 @@ def update_root_readme(all_data: dict[str, list[dict]]):
     print("✓ Updated root README.md (with nested grouping)")
 
 # Folder READMEs that list their own documents between the two AUTO-DOCS markers
-AUTO_READMES = ["Internal-Tools/Workers", "Internal-Tools/Runners"]
+AUTO_READMES = [
+    "Docs",
+    "Internal-Tools",
+    "Internal-Tools/Runners",
+    "Internal-Tools/Workers",
+    "Media",
+    "Project-Files",
+    "Urls-And-Endpoints",
+]
+RAW_URL = "https://raw.githubusercontent.com/Apex-Multi-Tool/Mistral-Workspace/main"
+# Files that cannot carry a {Context-Desc} block
+FIXED_DESCRIPTIONS = {
+    "Context/Changelog/Changelog.json": "Index of the changelog",
+    "Context/Docs/Docs.json": "Index of Docs",
+    "Context/EsportBettingBot/bettingbot.json": "Development context for Esport/Apex Betting Bot",
+    "Context/Internal-Tools/Internal-Tools.json": "Index of Internal Tools",
+    "Context/Media/Media.json": "Index of Media",
+    "Context/Project-Files/Project-Files.json": "Index of Project Files",
+    "Context/Urls-And-Endpoints/Urls-And-Endpoints.json": "Index of Urls and Endpoints",
+}
 AUTO_BLOCK = re.compile(
     r"^<!-- AUTO-DOCS:START -->$.*?^<!-- AUTO-DOCS:END -->$",
     re.DOTALL | re.MULTILINE,
@@ -174,11 +195,15 @@ def update_folder_readme(folder: str):
 
     lines = ["<!-- AUTO-DOCS:START -->"]
     for path in sorted(base.rglob("*")):
-        if not path.is_file() or path == readme or path.name.startswith("."):
+        if not path.is_file() or path.name.lower() == "readme.md" or path.name.startswith("."):
             continue
         rel = path.relative_to(base).as_posix()
-        desc = extract_description(path) or "*(no description)*"
-        lines.append(f"- [`{rel}`]({rel}) — {desc}")
+        full = path.as_posix()
+        desc = (extract_description(path) or FIXED_DESCRIPTIONS.get(full)
+                or "*(no description)*")
+        if folder == "Media":
+            desc = f"[Public URL]({RAW_URL}/{full.replace(' ', '%20')})"
+        lines.append(f"- [`{rel}`]({rel.replace(' ', '%20')}) — {desc}")
     if len(lines) == 1:
         lines.append("_No documents yet._")
     lines.append("<!-- AUTO-DOCS:END -->")
@@ -216,6 +241,7 @@ def main():
         # Show it under a nice name in the README
         all_data["Changelog"] = files
 
+    update_folder_readme("Context")  # after the JSON files are written
     update_root_readme(all_data)
     print("Done.")
 
