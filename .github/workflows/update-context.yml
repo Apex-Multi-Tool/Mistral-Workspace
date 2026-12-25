@@ -6,7 +6,16 @@ on:
       - 'Docs/**'
       - 'Internal-Tools/**'
       - 'Urls-And-Endpoints/**'
-      - '.github/workflows/update-context.yml'   # allow self-updates
+      - '.github/workflows/update-context.yml'
+      - '.github/scripts/update_context.py'
+
+  # Manual trigger (Force full rebuild)
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: 'Why are you forcing a rebuild? (optional)'
+        required: false
+        default: 'Manual full rebuild'
 
 permissions:
   contents: write
@@ -18,7 +27,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          fetch-depth: 0   # needed to detect changes properly
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -33,12 +42,12 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           
-          git add Context/ README.md Urls-And-Endpoints/ || true
+          git add Context/ README.md Urls-And-Endpoints/ Docs/ Media/ Internal-Tools/ || true
           
           if git diff --staged --quiet; then
             echo "No changes to commit"
           else
-            git commit -m "chore(context): update context indexes [skip ci]"
+            REASON="${{ github.event.inputs.reason || 'Auto update from push' }}"
+            git commit -m "chore(context): update context indexes – ${REASON} [skip ci]"
             git push
           fi
-concurrency: 
