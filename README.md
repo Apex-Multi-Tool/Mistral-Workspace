@@ -1,8 +1,8 @@
-# Mistral-Workspace
+# Mistral Workspace
 
-Workspace for Mistral / Apex Multi-Tool.
+**Workspace for Mistral LLM / ApexMultiToolsGroup Development**
 
-## Context Indexes (auto-updated)
+## Context Indexes (auto-updated when docs are Edited)
 
 ### Media
 
