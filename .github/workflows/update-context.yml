@@ -52,7 +52,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add Context/ README.md
+          git add Context/ README.md Internal-Tools/Workers/Readme.md Internal-Tools/Runners/Readme.md
           if git diff --staged --quiet; then
             echo "No changes to commit"
             exit 0
