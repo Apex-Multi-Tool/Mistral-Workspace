@@ -4,13 +4,7 @@ Group Internal Hosted Standalone Workers
 
 # Internal Dev Workers
 
-
-// **Collection Of Group Standalone Workers**
-
-1. **Cloudflare.Donation.Worker**
-
-
----
+## Standalone Workers
 
 <!-- AUTO-DOCS:START -->
 - [`Cloudflare.Donation.Worker.md`](Cloudflare.Donation.Worker.md) — Stripe Donation Page. Hosted as Cloudflare Worker. Used in the wiki.
