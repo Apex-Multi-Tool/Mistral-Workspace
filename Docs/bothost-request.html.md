@@ -111,7 +111,7 @@ Request TwitchBot Host Form. In HTML Format
       <p class="subtitle">Fill out the form below and we’ll get your bot running on your Twitch channel.</p>
 
       <!-- Replace YOUR_FORM_ID with your real Formspree form ID -->
-      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <form action=" https://formspree.io/f/xrpkoalp  " method="POST">
         
         <label for="name">Your Name</label>
         <input type="text" id="name" name="name" required placeholder="John Doe">
