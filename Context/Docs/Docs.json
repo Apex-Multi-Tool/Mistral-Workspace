@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T01:17:31Z",
+  "updated": "2026-12-25T01:22:06Z",
   "files": [
     {
       "path": "Docs/Readme.md",
@@ -7,9 +7,9 @@
       "description": null
     },
     {
-      "path": "Docs/bothost-request-edit.html.md",
-      "filename": "bothost-request-edit.html.md",
-      "description": "Request TwitchBot Host Form. In HTML Format"
+      "path": "Docs/bothost-request.html",
+      "filename": "bothost-request.html",
+      "description": null
     },
     {
       "path": "Docs/feedback-edit.html.md",
