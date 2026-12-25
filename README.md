@@ -37,6 +37,7 @@ Workspace for Mistral / Apex Multi-Tool.
 
 #### `Workers/`
 
+- [`Cloudflare.Donation.Worker.md`](Internal-Tools/Workers/Cloudflare.Donation.Worker.md) — Stripe Donation Page. Hosted as Cloudflare Worker. Used in the wiki.
 - [`Readme.md`](Internal-Tools/Workers/Readme.md) — Group Internal Hosted Standalone Workers
 
 ### Urls-And-Endpoints

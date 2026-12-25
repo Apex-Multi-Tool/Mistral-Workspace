@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T04:58:16Z",
+  "updated": "2026-12-25T05:02:44Z",
   "files": [
     {
       "path": "Internal-Tools/Readme.md",
@@ -21,6 +21,13 @@
       "subfolder": "Runners",
       "description": "ApexMultiToolsGroup Internal development Git Action Workflow runners",
       "last_modified": "2026-12-25T05:35:13+01:00"
+    },
+    {
+      "path": "Internal-Tools/Workers/Cloudflare.Donation.Worker.md",
+      "filename": "Cloudflare.Donation.Worker.md",
+      "subfolder": "Workers",
+      "description": "Stripe Donation Page. Hosted as Cloudflare Worker. Used in the wiki.",
+      "last_modified": "2026-12-25T06:02:31+01:00"
     },
     {
       "path": "Internal-Tools/Workers/Readme.md",
