@@ -37,7 +37,15 @@ jobs:
           python-version: '3.12'
 
       - name: Update Context JSONs + README
-        run: python .github/scripts/update_context.py
+        run: |
+          echo "=== Current directory ==="
+          pwd
+          echo "=== Listing .github ==="
+          ls -la .github || true
+          echo "=== Listing .github/scripts ==="
+          ls -la .github/scripts || true
+          echo "=== Trying to run the script ==="
+          python .github/scripts/update_context.py
 
       - name: Commit & Push changes
         run: |
