@@ -32,7 +32,7 @@ Workspace for Mistral / Apex Multi-Tool.
 
 #### `Runners/`
 
-- [`Content-Repo-Git.Action.md`](Internal-Tools/Runners/Content-Repo-Git.Action.md) — Content Repo Sync Git Workflow
+- [`Content-Repo-Git.Action.md`](Internal-Tools/Runners/Content-Repo-Git.Action.md) — Content Repo Sync Git Action Workflow
 - [`Readme.md`](Internal-Tools/Runners/Readme.md) — ApexMultiToolsGroup Internal development Git Action Workflow runners
 
 #### `Workers/`
