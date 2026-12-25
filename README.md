@@ -32,11 +32,12 @@ Workspace for Mistral / Apex Multi-Tool.
 
 #### `Runners/`
 
-- [`Readme.md`](Internal-Tools/Runners/Readme.md) — *(no description)*
+- [`Content-Repo-Git.Action.md`](Internal-Tools/Runners/Content-Repo-Git.Action.md) — Content Repo Sync Git Workflow
+- [`Readme.md`](Internal-Tools/Runners/Readme.md) — Content Repo Sync Git Workflow
 
 #### `Workers/`
 
-- [`Readme.md`](Internal-Tools/Workers/Readme.md) — *(no description)*
+- [`Readme.md`](Internal-Tools/Workers/Readme.md) — Context Repo Sync git action Runner
 
 ### Urls-And-Endpoints
 
