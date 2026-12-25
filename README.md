@@ -50,7 +50,7 @@ _No files yet._
 
 ### Changelog
 
-_No files yet._
+- [`CHANGELOG.md`](CHANGELOG.md) — Project changelog – tracks all important Context changes across Media, Docs, Internal-Tools, Project-Files and more.
 
 ---
 
