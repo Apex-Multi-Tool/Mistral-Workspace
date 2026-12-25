@@ -1,19 +1,15 @@
-{Context-Desc} 
- ApexMultiToolsGroup Internal development Git Action Workflow runners {/Context-Desc}
-        
+{Context-Desc}
+ApexMultiToolsGroup Internal development Git Action Workflow runners
+{/Context-Desc}
+
 # Internal Git Action Workflows
 
+## Live Git Actions
 
-// **Our Live Active Git Actions**
+| Workflow | Document | Description |
+|---|---|---|
+| Context-Repo-Sync | [Content-Repo-Git.Action.md](Content-Repo-Git.Action.md) | Content Repo Sync Git Workflow |
 
-1. **Context-Repo-Sync** -
-/Internal-Tools/Runners/Content-Repo-Git.Action.md
+## Under Development
 
----
-
-// **Under Development Git Actions**
-
-1. **Full Release workflow**
-
-
-
+1. Full Release workflow
