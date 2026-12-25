@@ -22,7 +22,7 @@ Workspace for Mistral / Apex Multi-Tool.
 
 ### Docs
 
-- [`Readme.md`](Docs/Readme.md) — *(no description)*
+- [`Readme.md`](Docs/Readme.md) — Request TwitchBot Host Form. In HTML Format
 - [`bothost-request.html`](Docs/bothost-request.html) — *(no description)*
 - [`feedback.html`](Docs/feedback.html) — *(no description)*
 
