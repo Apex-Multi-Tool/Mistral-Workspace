@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-25T06:22:00Z",
+  "updated": "2026-12-25T06:22:52Z",
   "files": [
     {
       "path": "Docs/Readme.md",
       "filename": "Readme.md",
       "subfolder": "",
-      "description": "Request TwitchBot Host Form. In HTML Format",
-      "last_modified": "2026-12-25T03:12:08+01:00"
+      "description": "Final versions of project documents",
+      "last_modified": "2026-12-25T07:22:38+01:00"
     },
     {
       "path": "Docs/bothost-request.html.md",
