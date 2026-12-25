@@ -3,11 +3,9 @@
         
 # Internal Git Action Workflows
 
-// **Our internal Git Actions**
+// **Our active Git Actions**
 
-**Active Runners**
-
-1. **Context-Sync** -
+1. **Context-Repo-Sync** -
 /Internal-Tools/Runners/Content-Repo-Git.Action.md
 
 ---
