@@ -37,7 +37,7 @@ Workspace for Mistral / Apex Multi-Tool.
 
 #### `Workers/`
 
-- [`Readme.md`](Internal-Tools/Workers/Readme.md) — Context Repo Sync git action Runner
+- [`Readme.md`](Internal-Tools/Workers/Readme.md) — Group Internal Hosted Standalone Workers
 
 ### Urls-And-Endpoints
 
