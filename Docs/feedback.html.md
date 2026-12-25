@@ -1,4 +1,3 @@
-
 {Context-Desc}
 Feedback Form. For EsportBettingBot
 {/Context-Desc}
