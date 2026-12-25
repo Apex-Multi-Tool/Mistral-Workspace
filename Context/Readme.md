@@ -1,22 +1,15 @@
 {Context-Desc}
-ApexMultiToolsGroup Endpoints & Urls
+ApexMultiToolsGroup project files
 {/Context-Desc}
 
-# Urls and Endpoints
+# Project Files
 
-Docs for our domains, forms and API endpoints.
-
-## Main domains
-
-- Wiki: wiki.apexmultitool.se
-- PWA app: pwa.apexmultitools.se
-- Twitch bot API: betbot-twitch.apexmultitools.se
+Files belonging to our projects.
 
 ## Files
 
 <!-- AUTO-DOCS:START -->
-- [`Contact-us-form.md`](Contact-us-form.md) — Formspree Endpoint used as contact us Form for EsportBettingBot access in wiki.js https://wiki.apexmultitool.se/contact-us.html/
-- [`Request-BotHost.Form.Endpoint.md`](Request-BotHost.Form.Endpoint.md) — Formspree Endpoint to the request bot host Form on the Wiki
+_No documents yet._
 <!-- AUTO-DOCS:END -->
 
 ## Adding files
