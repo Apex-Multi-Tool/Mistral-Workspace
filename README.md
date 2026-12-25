@@ -1,8 +1,8 @@
-# Mistral Workspace
+# Mistral-Workspace
 
-**Workspace for Mistral LLM / ApexMultiToolsGroup Development**
+Workspace for Mistral / Apex Multi-Tool.
 
-## Context Indexes (auto-updated when docs are Edited)
+## Context Indexes (auto-updated)
 
 ### Media
 
@@ -44,6 +44,7 @@
 
 - [`Contact-us-form.md`](Urls-And-Endpoints/Contact-us-form.md) — Formspree Endpoint used as contact us Form for EsportBettingBot access in wiki.js https://wiki.apexmultitool.se/contact-us.html/
 - [`Readme.md`](Urls-And-Endpoints/Readme.md) — *(no description)*
+- [`Request-BotHost.Form.Endpoint.md`](Urls-And-Endpoints/Request-BotHost.Form.Endpoint.md) — Formspree Endpoint to the request bot host Form on the Wiki
 
 ### Project-Files
 
