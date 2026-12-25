@@ -12,7 +12,7 @@ Workspace for Mistral / Apex Multi-Tool.
 - [`ApexPlatform-logo.jpg`](Media/ApexPlatform-logo.jpg) — *(no description)*
 - [`Donations-Icon.jpg`](Media/Donations-Icon.jpg) — *(no description)*
 - [`Donations-Logo.jpg`](Media/Donations-Logo.jpg) — *(no description)*
-- [`Readme.md`](Media/Readme.md) — *(no description)*
+- [`Readme.md`](Media/Readme.md) — Full ApexMultiTools Endpoints | Media Bucket & Public Urls.
 - [`admin-logo.png`](Media/admin-logo.png) — *(no description)*
 - [`apex-betting-bot-logo.jpg`](Media/apex-betting-bot-logo.jpg) — *(no description)*
 - [`apex-platform-logo.jpg`](Media/apex-platform-logo.jpg) — *(no description)*
