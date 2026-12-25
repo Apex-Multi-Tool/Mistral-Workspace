@@ -16,6 +16,7 @@ Docs for our domains, forms and API endpoints.
 
 <!-- AUTO-DOCS:START -->
 - [`Contact-us-form.md`](Contact-us-form.md) — Formspree Endpoint used as contact us Form for EsportBettingBot access in wiki.js https://wiki.apexmultitool.se/contact-us.html/
+- [`Request-BotHost.Form.Endpoint.html`](Request-BotHost.Form.Endpoint.html) — *(no description)*
 - [`Request-BotHost.Form.Endpoint.md`](Request-BotHost.Form.Endpoint.md) — Formspree Endpoint to the request bot host Form on the Wiki
 <!-- AUTO-DOCS:END -->
 

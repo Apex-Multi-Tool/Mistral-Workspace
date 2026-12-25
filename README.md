@@ -46,6 +46,7 @@ Agents: find the latest project context data in [`Context/`](Context/).
 
 - [`Contact-us-form.md`](Urls-And-Endpoints/Contact-us-form.md) — Formspree Endpoint used as contact us Form for EsportBettingBot access in wiki.js https://wiki.apexmultitool.se/contact-us.html/
 - [`Readme.md`](Urls-And-Endpoints/Readme.md) — ApexMultiToolsGroup Endpoints & Urls
+- [`Request-BotHost.Form.Endpoint.html`](Urls-And-Endpoints/Request-BotHost.Form.Endpoint.html) — *(no description)*
 - [`Request-BotHost.Form.Endpoint.md`](Urls-And-Endpoints/Request-BotHost.Form.Endpoint.md) — Formspree Endpoint to the request bot host Form on the Wiki
 
 ### Project-Files
