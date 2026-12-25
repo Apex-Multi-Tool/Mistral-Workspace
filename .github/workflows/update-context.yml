@@ -6,12 +6,13 @@ on:
     paths:
       - 'Media/**'
       - 'Docs/**'
-      - 'Internal-Tools/**'
+      - 'Internal-Tools/**'          # already covers Workers/ and Runners/
       - 'Urls-And-Endpoints/**'
-      - 'Project-Files/**'                    # ← new
+      - 'Project-Files/**'
+      - 'CHANGELOG.md'               # ← new
       - '.github/workflows/update-context.yml'
       - '.github/scripts/update_context.py'
-
+      
   workflow_dispatch:
     inputs:
       reason:
@@ -52,7 +53,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-          git add Context/ README.md \
+          git add Context/ README.md CHANGELOG.md \
                   Media/ Docs/ Internal-Tools/ Urls-And-Endpoints/ Project-Files/ || true
 
           if git diff --staged --quiet; then
