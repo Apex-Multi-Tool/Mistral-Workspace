@@ -24,7 +24,7 @@ Workspace for Mistral / Apex Multi-Tool.
 
 - [`Readme.md`](Docs/Readme.md) — Request TwitchBot Host Form. In HTML Format
 - [`bothost-request.html.md`](Docs/bothost-request.html.md) — Request TwitchBot Host Form. In HTML Format
-- [`feedback.html`](Docs/feedback.html) — *(no description)*
+- [`feedback.html.md`](Docs/feedback.html.md) — Feedback Form. For EsportBettingBot
 
 ### Internal-Tools
 

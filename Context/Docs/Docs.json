@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T02:13:10Z",
+  "updated": "2026-12-25T02:13:35Z",
   "files": [
     {
       "path": "Docs/Readme.md",
@@ -14,10 +14,10 @@
       "description": "Request TwitchBot Host Form. In HTML Format"
     },
     {
-      "path": "Docs/feedback.html",
-      "filename": "feedback.html",
+      "path": "Docs/feedback.html.md",
+      "filename": "feedback.html.md",
       "subfolder": "",
-      "description": null
+      "description": "Feedback Form. For EsportBettingBot"
     }
   ]
 }
