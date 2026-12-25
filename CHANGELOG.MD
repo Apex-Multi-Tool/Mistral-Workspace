@@ -6,7 +6,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
 {Context-Desc}
-Project changelog – tracks all important changes across Media, Docs, Internal-Tools, Project-Files and more.
+Project changelog – tracks all important Context changes across Media, Docs, Internal-Tools, Project-Files and more.
 {/Context-Desc}
 
 ## [Unreleased]
